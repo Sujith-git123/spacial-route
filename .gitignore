@@ -1,0 +1,9 @@
+# Compiled Binaries
+*.exe
+*.out
+main
+
+# IDEs and System files
+.vscode/
+.idea/
+.DS_Store

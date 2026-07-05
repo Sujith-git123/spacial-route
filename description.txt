@@ -1,0 +1,7 @@
+Contraction Hierarchies Routing Engine | C++
+
+Developed a high-performance shortest-path routing engine using the Contraction Hierarchies acceleration technique to reduce repeated route-query time.
+Designed a cache-friendly Forward Star graph representation with a counting-sort-based pipeline to store outgoing edges contiguously in memory.
+Implemented graph preprocessing with localized Dijkstra-based witness searches to decide when shortcut edges are required during node contraction.
+Optimized preprocessing using a lazy priority-queue update strategy to avoid redundant global recomputation of node priorities.
+Built an upward-restricted bidirectional query router with recursive shortcut unpacking to reconstruct the final physical path.what about this one
